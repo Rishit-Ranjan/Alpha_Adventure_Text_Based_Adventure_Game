@@ -45,4 +45,8 @@ Interact with the game by typing commands into the input field at the bottom of 
     ```sh
     java AdventureGame
     ```
-A window will appear, and your adventure will begin!
+A window will appear, and your adventure will begin!<br/><br/>
+
+<img width="984" height="742" alt="Screenshot 2025-09-23 102010" src="https://github.com/user-attachments/assets/edb1e418-e65e-4fae-a0cb-68c0f5c45dca" />
+
+
